@@ -4,6 +4,6 @@ In this wiki we document and explain all the phases needed to complete the final
 We start from the requirements to the final implementation going throught the design. <br />
 In fact we divided the work in three phases:
 
-1. **Requirements**
-2. **Design**
-3. **Implementation**
+* **Requirements**
+* **Design**
+* **Implementation**
