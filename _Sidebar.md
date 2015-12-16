@@ -1,10 +1,10 @@
 Home
-* Phase 1: Requirements
+Phase 1: Requirements
   * 1 Find concepts related to this domain
   * 2 Goal and activities
   * 3 Exposed services
   * 4 Concrete scenarios: use cases
-* Phase 2: Design
+Phase 2: Design
   * ER Diagram
   * Software architecture for the project
   * Mock up service
@@ -15,7 +15,7 @@ Home
     * Service 5
     * Service 6
   * Initial user interface
-* Phase 3: Implementation
+Phase 3: Implementation
   * Implementation of real services
   * Real database
   * User Interface
