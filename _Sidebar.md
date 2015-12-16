@@ -1,9 +1,9 @@
 * Home
 * Phase 1: Requirements
-  * 1 Find concepts related to this domain
-  * 2 Goal and activities
-  * 3 Exposed services
-  * 4 Concrete scenarios: use cases
+  * Concepts
+  * Goal and activities
+  * Exposed services
+  * Concrete scenarios: use cases
 * Phase 2: Design
   * ER Diagram
   * Software architecture for the project
