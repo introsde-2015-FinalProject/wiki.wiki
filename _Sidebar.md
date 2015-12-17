@@ -1,10 +1,10 @@
 * [Home](Home)
-* Phase 1: Requirements(Requirements)
+* [Phase 1: Requirements](Requirements)
   * [Goal and activities](Goal)
   * [Exposed services](ExposedService)
   * [Concrete scenarios: use cases](UseCase)
 * Phase 2: [Design](Design)
-  * ER Diagram
+  * [ER Diagram](er.md)
   * Software architecture for the project
   * Mock up service
     * Service 1
