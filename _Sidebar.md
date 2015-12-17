@@ -4,7 +4,7 @@
   * [Exposed services](ExposedService)
   * [Concrete scenarios: use cases](UseCase)
 * Phase 2: [Design](Design)
-  * [ER Diagram](er.md)
+  * [ER Diagram](Er)
   * Software architecture for the project
   * Mock up service
     * Service 1
