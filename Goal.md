@@ -2,8 +2,8 @@
 ## **User**
 
 ### Goal
-![User Goal](https://gitbub.com/IntroSDE-FinalProject/wiki/wiki/img/UserGoal.png)
-![](/wiki/img/UserGoal.png)
+![User Goal](img/UserGoal.png)
+
 
 ### Profile
 * **Personal data**
