@@ -12,8 +12,7 @@
   * birthdate
   * fiscal code
   * email
-  * services(e.g. facebook, instagram, twitter...)
-gender
+  * gender
   * origin race
   * family tutor (yes-no, or name of family supervisor)
 * **body profile**

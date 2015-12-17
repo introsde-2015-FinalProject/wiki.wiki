@@ -1,6 +1,5 @@
 * [Home](Home)
-* Phase 1: Requirements
-  * Concepts
+* Phase 1: Requirements(Requirements)
   * [Goal and activities](Goal)
   * [Exposed services](ExposedService)
   * [Concrete scenarios: use cases](UseCase)
