@@ -2,7 +2,7 @@
 ## **User**
 
 ### Goal
-![User Goal](/img/UserGoal.png)
+![User Goal](https://gitbub.com/IntroSDE-FinalProject/wiki/wiki/img/UserGoal.png)
 
 
 ### Profile
