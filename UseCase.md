@@ -2,11 +2,10 @@
 
 
 ## **User**
-![User UseCase](/img/UseCaseUser.png)
-
+![User UseCase](img/UseCaseUser.png)
 
 ## **Doctor**
-![Doctor UseCase](/img/UseCaseDoctor.png)
+![Doctor UseCase](img/UseCaseDoctor.png)
 
 ## **Family**
-![Family UseCase](/img/UseCaseFamily.png)
+![Family UseCase](img/UseCaseFamily.png)
