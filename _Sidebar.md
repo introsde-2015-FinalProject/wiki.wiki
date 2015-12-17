@@ -1,10 +1,10 @@
-* Home
+* [Home](Home)
 * Phase 1: Requirements
   * Concepts
-  * Goal and activities
-  * Exposed services
-  * Concrete scenarios: use cases
-* Phase 2: Design
+  * [Goal and activities](Goal)
+  * [Exposed services](ExposedService)
+  * [Concrete scenarios: use cases](UseCase)
+* Phase 2: [Design](Design)
   * ER Diagram
   * Software architecture for the project
   * Mock up service
@@ -15,7 +15,7 @@
     * Service 5
     * Service 6
   * Initial user interface
-* Phase 3: Implementation
+* Phase 3: [Implementation](Implementation)
   * Implementation of real services
   * Real database
   * User Interface
