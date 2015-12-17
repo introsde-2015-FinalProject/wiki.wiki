@@ -34,7 +34,7 @@ gender
 ## **Doctor**
 
 ### Goal
-![User Goal](/img/DoctorGoal.png)
+![User Goal](img/DoctorGoal.png)
 
 
 ### Profile
@@ -62,7 +62,7 @@ gender
 ## **Family**
 
 ### Goal
-![Family Goal](/img/FamilyGoal.png)
+![Family Goal](img/FamilyGoal.png)
 
 
 ### Profile
