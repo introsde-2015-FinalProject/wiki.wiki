@@ -15,48 +15,34 @@
 			<xs:element name="healthprofile" type="measureType"/>
 		</xs:sequence>
 	</xs:complexType>
-	
 	<xs:complexType name="doctorType">
-	<xs:attribute name="idDoctor" type="xs:integer"></xs:attribute>
-	<xs:sequence>
+		<xs:attribute name="idDoctor" type="xs:integer"/>
+		<xs:sequence>
 			<xs:element name="firstname" type="xs:string"/>
 			<xs:element name="lastname" type="xs:string"/>
 			<xs:element name="specialization" type="xs:string"/>
 			<xs:element name="city" type="xs:string"/>
 		</xs:sequence>
 	</xs:complexType>
-	
 	<xs:complexType name="measureType">
-	<xs:attribute name="idMeasure" type="xs:integer"></xs:attribute>
-	<xs:sequence>
-	<xs:element name="measureDefinition" type="measureDefinitionType"></xs:element>
+		<xs:attribute name="idMeasure" type="xs:integer"/>
+		<xs:sequence>
+			<xs:element name="measureDefinition" type="measureDefinitionType"/>
 			<xs:element name="value" type="xs:string"/>
 			<xs:element name="timestamp" type="xs:dateTime"/>
-			<xs:element name="measureRange" type="measureDefaultRangeType"></xs:element>
 		</xs:sequence>
 	</xs:complexType>
 	
-	
-	<xs:complexType name="measureDefaultRangeType">
-	<xs:attribute name="idMeasureDefaultRange" type="xs:integer"></xs:attribute>
-	<xs:sequence>
-			<xs:element name="rangename" type="xs:string"/>
+	<xs:complexType name="measureDefinitionType">
+		<xs:attribute name="idMeasureDefintion" type="xs:integer"/>
+		<xs:sequence>
+			<xs:element name="measureName" type="xs:string"/>
+			<xs:element name="measureType" type="xs:string"/>
 			<xs:element name="startValue" type="xs:string"/>
 			<xs:element name="endValue" type="xs:string"/>
 			<xs:element name="alarmLevel" type="xs:string"/>
 		</xs:sequence>
 	</xs:complexType>
-	
-	
-	<xs:complexType name="measureDefinitionType">
-	<xs:attribute name="idMeasureDefintion" type="xs:integer"></xs:attribute>
-	<xs:sequence>
-			<xs:element name="measureName" type="xs:string"/>
-			<xs:element name="measureType" type="xs:string"/>
-		</xs:sequence>
-	</xs:complexType>
-
-	
 	<xs:simpleType name="addressType">
 		<xs:restriction base="xsd:string">
 			<xs:pattern value="[^@]+@[^\.]+\..+"/>
