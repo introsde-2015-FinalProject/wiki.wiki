@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<user idUser="1234">
+	<firstname>str1234</firstname>
+	<lastname>str1234</lastname>
+	<birthdate>2012-12-13T12:12:12</birthdate>
+	<email>str1234</email>
+	<fiscalcode>str1234</fiscalcode>
+	<gender>M</gender>
+	<familytutor idFamily="1234">
+		<firstname>str1234</firstname>
+		<lastname>str1234</lastname>
+		<role>str1234</role>
+	</familytutor>
+	<doctor idDoctor="1234">
+		<firstname>str1234</firstname>
+		<lastname>str1234</lastname>
+		<specialization>str1234</specialization>
+		<city>str1234</city>
+	</doctor>
+	<healthprofile>
+		<measure idMeasure="1234">
+			<measureDefinition idMeasureDefintion="1234">
+				<measureName>str1234</measureName>
+				<measureType>str1234</measureType>
+				<startValue>str1234</startValue>
+				<endValue>str1234</endValue>
+				<alarmLevel>str1234</alarmLevel>
+			</measureDefinition>
+			<value>str1234</value>
+			<timestamp>2012-12-13T12:12:12</timestamp>
+		</measure>
+	</healthprofile>
+	<targets>
+		<target idTarget="1234">
+			<measureDefinition idMeasureDefintion="1234">
+				<measureName>str1234</measureName>
+				<measureType>str1234</measureType>
+				<startValue>str1234</startValue>
+				<endValue>str1234</endValue>
+				<alarmLevel>str1234</alarmLevel>
+			</measureDefinition>
+			<value>str1234</value>
+			<startDateTarget>2012-12-13T12:12:12</startDateTarget>
+			<endDateTarget>2012-12-13T12:12:12</endDateTarget>
+			<conditionTarget>str1234</conditionTarget>
+			<achieve>true</achieve>
+		</target>
+	</targets>
+	<listreminder>
+		<reminder idReminder="1234">
+			<text>str1234</text>
+			<createReminder>2012-12-13T12:12:12</createReminder>
+			<expireReminder>2012-12-13T12:12:12</expireReminder>
+			<autocreate>true</autocreate>
+		</reminder>
+	</listreminder>
+</user>
