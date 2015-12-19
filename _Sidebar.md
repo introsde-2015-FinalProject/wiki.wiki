@@ -6,13 +6,13 @@
 * Phase 2: [Design](Design)
   * [ER Diagram](Er)
   * Software architecture for the project
-  * Mock up service
-    * Service 1
-    * Service 2
-    * Service 3
-    * Service 4
-    * Service 5
-    * Service 6
+  * Mock up service: UML Class Diagram
+    * User interface
+    * Process Centric Services
+    * Business Logic Services
+    * Storage Services
+    * Local Database Services
+    * Adapter Services
   * Initial user interface
 * Phase 3: [Implementation](Implementation)
   * Implementation of real services
