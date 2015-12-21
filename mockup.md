@@ -2,7 +2,7 @@
 ## User
 
 createUser() --> User
-updateUser(idUser) --> Bool
+updateUser(User) --> Bool
 readTargets(idUser) --> List<Target> (call readTargets in BLS, class User)
 insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User)
 visualizeMeasure(idUser) --> List<Measure> (call visualizeMeasure in BLS, class User)
@@ -17,7 +17,7 @@ insertNewMeasure(idUser, measureName, value) [Integration Logic 1]
 ## Doctor
 
 createDoctor() --> Doctor
-updateDoctor() --> Bool
+updateDoctor(Doctor) --> Bool
 checkVitalSigns(idUser) --> List<MeasureDefinition> (compare current measures with the ranges defined in the Database)
 readTarget(idUser)  --> List<Target> (call readTargets in BLS, class User)
 insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User)
@@ -54,15 +54,43 @@ receiveAlarm(idUser) --> List<Reminder>
 visualizeDailyActivities(idUser) --> List<Measure>, List<Target>, List<Reminder>
 
 # Storage Services
-
-# Local Database Service
-
 getUser(idUser) --> User
 getDoctor(idDoctor) --> Doctor
 deleteUser(idUser) --> Bool 
 deleteDoctor(idDoctor) --> Bool
+updateUser(User)
+updateDoctor(Doctor) --> Bool
+createDoctor() --> Doctor
+createUser() --> User
+getFamily(idFamily) --> Family
 setMeasure(idUser, measure, value) --> Bool
 getTargetByMeasure(idUser, measureName) --> Target
+getCurrentHealth(idUser) --> List<Measure>
+getReminder(idUser) --> List<Reminder>
+getVitalSigns(idUser) --> List<Measure>
+getMeasureDefinition(idMeasureDef) --> MeaureDefinition
+getTargets(idUser) --> List<Target>
+setTarget(Target) --> Bool
+getMeasure(idUser) --> List<Measure>
+getUsersByDoctor(idUser) --> List<User>
+getCurrentHealth(idUser) --> List<Measure>
+setRimender(Reminder) --> Bool
+getSuggestion()
+getMotivationPhrase()
+getMotivationImage()
+
+# Local Database Service
+createUser() --> User
+getUser(idUser) --> User
+deleteUser(idUser) --> Bool
+updateUser(User)
+createDoctor() --> Doctor
+getDoctor(idDoctor) --> Doctor
+deleteDoctor(idDoctor) --> Bool
+updateDoctor(Doctor) --> Bool
+getFamily(idFamily) --> Family
+getTargetByMeasure(idUser, measureName) --> Target
+setMeasure(idUser, measure, value) --> Bool
 getCurrentHealth(idUser) --> List<Measure>
 getReminder(idUser) --> List<Reminder>
 getVitalSigns(idUser) --> List<Measure>
