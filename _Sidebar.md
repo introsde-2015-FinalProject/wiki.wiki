@@ -8,7 +8,7 @@
   * [Software architecture for the project](softwareArchitecture)
   * Mock up service: UML Class Diagram
     * User interface
-    * Process Centric Services
+    * [Process Centric Services](PCS)
     * Business Logic Services
     * Storage Services
     * Local Database Services
