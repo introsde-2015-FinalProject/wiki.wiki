@@ -45,7 +45,7 @@ visualizeMeasure(idUser) --> List<Measure>
 ## Doctor
 readDoctor() --> Doctor
 deleteDoctor() --> Bool
-getPatientList(idDoctor) --> List<User> 
+getPatientList(idDoctor) --> List<User>
 
 
 ## Family
@@ -56,7 +56,7 @@ visualizeDailyActivities(idUser) --> List<Measure>, List<Target>, List<Reminder>
 # Storage Services
 getUser(idUser) --> User
 getDoctor(idDoctor) --> Doctor
-deleteUser(idUser) --> Bool 
+deleteUser(idUser) --> Bool
 deleteDoctor(idDoctor) --> Bool
 updateUser(User)
 updateDoctor(Doctor) --> Bool
