@@ -12,7 +12,7 @@
 
 ---
 
-### **I° Integration Logic: insertNewMeasure(idUser, measureName, value)** *
+### **I° Integration Logic: insertNewMeasure(idUser, measureName, value)**
     * *SS* **setMeasure(idUser, measureName, Value)** (save new Measure in the Database)
     * *BLS* **checkTarget(Measure)** (check if the new Measure satisfies a target)
     * *SS* **getMotivationPhrase()**
