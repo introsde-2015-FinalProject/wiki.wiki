@@ -5,7 +5,7 @@
   * [Concrete scenarios: use cases](UseCase)
 * Phase 2: [Design](Design)
   * [ER Diagram](Er)
-  * Software architecture for the project
+  * [Software architecture for the project](softwareArchitecture)
   * Mock up service: UML Class Diagram
     * User interface
     * Process Centric Services
