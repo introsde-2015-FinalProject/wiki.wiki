@@ -9,11 +9,16 @@
 * **getCurrentHealth(idUser)** --> List<Measure>
 * **visualizeSuggestion(idUser)** --> Reminder
 * **insertNewMeasure(idUser, measureName, value)** <br />
-### * **I° Integration Logic: insertNewMeasure(idUser, measureName, value)** *
+
+---
+
+### **I° Integration Logic: insertNewMeasure(idUser, measureName, value)** *
     * *SS* **setMeasure(idUser, measureName, Value)** (save new Measure in the Database)
     * *BLS* **checkTarget(Measure)** (check if the new Measure satisfies a target)
     * *SS* **getMotivationPhrase()**
     * *BLS* **getCurrentHealth()** (send list of measures to the client)
+
+---
 
 ## **Doctor**
 
