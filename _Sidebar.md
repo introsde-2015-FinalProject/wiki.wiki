@@ -6,7 +6,7 @@
 * Phase 2: [Design](Design)
   * [ER Diagram](Er)
   * [Software architecture for the project](softwareArchitecture)
-  * [Mock up service: UML Class Diagram](mokup)
+  * [Mock up service: UML Class Diagram](mockup)
     * User interface
     * [Process Centric Services](PCS)
     * [Business Logic Services](BLS)
