@@ -28,6 +28,8 @@ checkPatient(idUser) --> List<Reminder> [Integration Logic 2]
     3. SS getMotiviationPhrase() (the phrase changes based on the result of checkVitalSigns)
     4. BLS setReminder()
 
+---
+
 # Business Logic Services
 ## User
 readUser(idUser) --> User <br/>
@@ -52,6 +54,8 @@ getPatientList(idDoctor) --> List<User> <br/>
 visualizeData(idUser) <br/>
 receiveAlarm(idUser) --> List<Reminder> <br/>
 visualizeDailyActivities(idUser) --> List<Measure>, List<Target>, List<Reminder> <br/>
+
+---
 
 # Storage Services
 getUser(idUser) --> User <br/>
@@ -79,6 +83,8 @@ getSuggestion() <br/>
 getMotivationPhrase() <br/>
 getMotivationImage() <br/>
 
+---
+
 # Local Database Service
 createUser() --> User <br/>
 getUser(idUser) --> User <br/>
@@ -101,6 +107,8 @@ getMeasure(idUser) --> List<Measure> <br/>
 getUsersByDoctor(idUser) --> List<User> <br/>
 getCurrentHealth(idUser) --> List<Measure> <br/>
 setRimender(Reminder) --> Bool <br/>
+
+---
 
 # Adapter Services
 getSuggestion() <br/>
