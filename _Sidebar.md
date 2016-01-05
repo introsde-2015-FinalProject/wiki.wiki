@@ -6,13 +6,13 @@
 * Phase 2: [Design](Design)
   * [ER Diagram](Er)
   * [Software architecture for the project](softwareArchitecture)
-  * [Mock up service: UML Class Diagram] (mokup)
+  * [Mock up service: UML Class Diagram](mokup)
     * User interface
     * [Process Centric Services](PCS)
-    * Business Logic Services
-    * Storage Services
-    * Local Database Services
-    * Adapter Services
+    * [Business Logic Services](BLS)
+    * [Storage Services](SS)
+    * [Local Database Services](LDS)
+    * [Adapter Services](AS)
   * Initial user interface
 * Phase 3: [Implementation](Implementation)
   * Implementation of real services
