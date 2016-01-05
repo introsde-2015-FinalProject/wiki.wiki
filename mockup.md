@@ -1,13 +1,13 @@
 # Process Centric Services
 ## User
 
-createUser() --> User
-updateUser(User) --> Bool
-readTargets(idUser) --> List<Target> (call readTargets in BLS, class User)
-insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User)
-visualizeMeasure(idUser) --> List<Measure> (call visualizeMeasure in BLS, class User)
-getCurrentHealth(idUser) --> List<Measure>
-visualizeSuggestion(idUser) --> Reminder
+createUser() --> User <br/>
+updateUser(User) --> Bool <br/>
+readTargets(idUser) --> List<Target> (call readTargets in BLS, class User) <br/>
+insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User) <br/>
+visualizeMeasure(idUser) --> List<Measure> (call visualizeMeasure in BLS, class User) <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+visualizeSuggestion(idUser) --> Reminder <br/>
 insertNewMeasure(idUser, measureName, value) [Integration Logic 1]
     1. SS setMeasure(idUser, measureName, Value) (save new Measure in the Database)
     2. BLS checkTarget(Measure) (check if the new Measure satisfies a target)
@@ -16,12 +16,12 @@ insertNewMeasure(idUser, measureName, value) [Integration Logic 1]
 
 ## Doctor
 
-createDoctor() --> Doctor
-updateDoctor(Doctor) --> Bool
-checkVitalSigns(idUser) --> List<MeasureDefinition> (compare current measures with the ranges defined in the Database)
-readTarget(idUser)  --> List<Target> (call readTargets in BLS, class User)
-insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User)
-visualizeMeasure(idUser) --> List<Measure> (call visualizeMeasure in BLS, class User)
+createDoctor() --> Doctor <br/>
+updateDoctor(Doctor) --> Bool <br/>
+checkVitalSigns(idUser) --> List<MeasureDefinition> (compare current measures with the ranges defined in the Database) <br/>
+readTarget(idUser)  --> List<Target> (call readTargets in BLS, class User) <br/>
+insertNewTarget(Target, idUser) --> Bool (call insertNewTarget in BLS, class User) <br/>
+visualizeMeasure(idUser) --> List<Measure> (call visualizeMeasure in BLS, class User) <br/>
 checkPatient(idUser) --> List<Reminder> [Integration Logic 2]
     1. BLS getCurrentHealth()
     2. BLS checkVitalSigns()
@@ -30,79 +30,79 @@ checkPatient(idUser) --> List<Reminder> [Integration Logic 2]
 
 # Business Logic Services
 ## User
-readUser(idUser) --> User
-deleteUser(idUser) --> Bool
-getCurrentHealth(idUser) --> List<Measure>
-visualizeReminder(idUser) --> List<Reminder>
-visualizeSuggestion(idUser) --> Reminder
-visualizeMeasure(idUser) --> List<Measure>
-insertNewReminder(idUser) --> Bool
-checkTarget(Measure) --> Bool
-readTargets(idUser) --> List<Target>
-insertNewTarget(Target, idUser) --> Bool
-visualizeMeasure(idUser) --> List<Measure>
+readUser(idUser) --> User <br/>
+deleteUser(idUser) --> Bool <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+visualizeReminder(idUser) --> List<Reminder> <br/>
+visualizeSuggestion(idUser) --> Reminder <br/>
+visualizeMeasure(idUser) --> List<Measure> <br/>
+insertNewReminder(idUser) --> Bool <br/>
+checkTarget(Measure) --> Bool <br/>
+readTargets(idUser) --> List<Target> <br/>
+insertNewTarget(Target, idUser) --> Bool <br/>
+visualizeMeasure(idUser) --> List<Measure> <br/>
 
 ## Doctor
-readDoctor() --> Doctor
-deleteDoctor() --> Bool
-getPatientList(idDoctor) --> List<User>
+readDoctor() --> Doctor <br/>
+deleteDoctor() --> Bool <br/>
+getPatientList(idDoctor) --> List<User> <br/>
 
 
 ## Family
-visualizeData(idUser)
-receiveAlarm(idUser) --> List<Reminder>
-visualizeDailyActivities(idUser) --> List<Measure>, List<Target>, List<Reminder>
+visualizeData(idUser) <br/>
+receiveAlarm(idUser) --> List<Reminder> <br/>
+visualizeDailyActivities(idUser) --> List<Measure>, List<Target>, List<Reminder> <br/>
 
 # Storage Services
-getUser(idUser) --> User
-getDoctor(idDoctor) --> Doctor
-deleteUser(idUser) --> Bool
-deleteDoctor(idDoctor) --> Bool
-updateUser(User)
-updateDoctor(Doctor) --> Bool
-createDoctor() --> Doctor
-createUser() --> User
-getFamily(idFamily) --> Family
-setMeasure(idUser, measure, value) --> Bool
-getTargetByMeasure(idUser, measureName) --> Target
-getCurrentHealth(idUser) --> List<Measure>
-getReminder(idUser) --> List<Reminder>
-getVitalSigns(idUser) --> List<Measure>
-getMeasureDefinition(idMeasureDef) --> MeaureDefinition
-getTargets(idUser) --> List<Target>
-setTarget(Target) --> Bool
-getMeasure(idUser) --> List<Measure>
-getUsersByDoctor(idUser) --> List<User>
-getCurrentHealth(idUser) --> List<Measure>
-setRimender(Reminder) --> Bool
-getSuggestion()
-getMotivationPhrase()
-getMotivationImage()
+getUser(idUser) --> User <br/>
+getDoctor(idDoctor) --> Doctor <br/>
+deleteUser(idUser) --> Bool <br/>
+deleteDoctor(idDoctor) --> Bool <br/>
+updateUser(User) <br/>
+updateDoctor(Doctor) --> Bool <br/>
+createDoctor() --> Doctor <br/>
+createUser() --> User <br/>
+getFamily(idFamily) --> Family <br/>
+setMeasure(idUser, measure, value) --> Bool <br/>
+getTargetByMeasure(idUser, measureName) --> Target <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+getReminder(idUser) --> List<Reminder> <br/>
+getVitalSigns(idUser) --> List<Measure> <br/>
+getMeasureDefinition(idMeasureDef) --> MeaureDefinition <br/>
+getTargets(idUser) --> List<Target> <br/>
+setTarget(Target) --> Bool <br/>
+getMeasure(idUser) --> List<Measure> <br/>
+getUsersByDoctor(idUser) --> List<User> <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+setRimender(Reminder) --> Bool <br/>
+getSuggestion() <br/>
+getMotivationPhrase() <br/>
+getMotivationImage() <br/>
 
 # Local Database Service
-createUser() --> User
-getUser(idUser) --> User
-deleteUser(idUser) --> Bool
-updateUser(User)
-createDoctor() --> Doctor
-getDoctor(idDoctor) --> Doctor
-deleteDoctor(idDoctor) --> Bool
-updateDoctor(Doctor) --> Bool
-getFamily(idFamily) --> Family
-getTargetByMeasure(idUser, measureName) --> Target
-setMeasure(idUser, measure, value) --> Bool
-getCurrentHealth(idUser) --> List<Measure>
-getReminder(idUser) --> List<Reminder>
-getVitalSigns(idUser) --> List<Measure>
-getMeasureDefinition(idMeasureDef) --> MeaureDefinition
-getTargets(idUser) --> List<Target>
-setTarget(Target) --> Bool
-getMeasure(idUser) --> List<Measure>
-getUsersByDoctor(idUser) --> List<User>
-getCurrentHealth(idUser) --> List<Measure>
-setRimender(Reminder) --> Bool
+createUser() --> User <br/>
+getUser(idUser) --> User <br/>
+deleteUser(idUser) --> Bool <br/>
+updateUser(User) <br/>
+createDoctor() --> Doctor <br/>
+getDoctor(idDoctor) --> Doctor <br/>
+deleteDoctor(idDoctor) --> Bool <br/>
+updateDoctor(Doctor) --> Bool <br/>
+getFamily(idFamily) --> Family <br/>
+getTargetByMeasure(idUser, measureName) --> Target <br/>
+setMeasure(idUser, measure, value) --> Bool <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+getReminder(idUser) --> List<Reminder> <br/>
+getVitalSigns(idUser) --> List<Measure> <br/>
+getMeasureDefinition(idMeasureDef) --> MeaureDefinition <br/>
+getTargets(idUser) --> List<Target> <br/>
+setTarget(Target) --> Bool <br/>
+getMeasure(idUser) --> List<Measure> <br/>
+getUsersByDoctor(idUser) --> List<User> <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+setRimender(Reminder) --> Bool <br/>
 
 # Adapter Services
-getSuggestion()
-getMotivationPhrase()
-getMotivationImage()
+getSuggestion() <br/>
+getMotivationPhrase() <br/>
+getMotivationImage() <br/>
