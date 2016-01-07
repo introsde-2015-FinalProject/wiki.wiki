@@ -97,7 +97,7 @@ updateDoctor(Doctor) --> Bool <br/>
 getFamily(idFamily) --> Family <br/>
 getUsersByDoctor(idUser) --> List<User> <br/>
 getCurrentHealth(idUser) --> List<Measure> <br/>
-getTargetByMeasure(idUser, idMeasureDef) --> Target <br/>
+getTargetByMeasure(idPerson, idMeasureDef) --> Target <br/>
 getTargets(idUser) --> List<Target> <br/>
 setTarget(Target) --> Bool <br/>
 updateTarget(Target) --> 0 if ok else -1 <br/>
