@@ -95,18 +95,26 @@ getDoctor(idDoctor) --> Doctor <br/>
 deleteDoctor(idDoctor) --> Bool <br/>
 updateDoctor(Doctor) --> Bool <br/>
 getFamily(idFamily) --> Family <br/>
-getTargetByMeasure(idUser, measureName) --> Target <br/>
-setMeasure(idUser, measure, value) --> Bool <br/>
-getCurrentHealth(idUser) --> List<Measure> <br/>
-getReminder(idUser) --> List<Reminder> <br/>
-getVitalSigns(idUser) --> List<Measure> <br/>
-getMeasureDefinition(idMeasureDef) --> MeaureDefinition <br/>
-getTargets(idUser) --> List<Target> <br/>
-setTarget(Target) --> Bool <br/>
-getMeasure(idUser) --> List<Measure> <br/>
 getUsersByDoctor(idUser) --> List<User> <br/>
 getCurrentHealth(idUser) --> List<Measure> <br/>
-setRimender(Reminder) --> Bool <br/>
+getTargetByMeasure(idUser, idMeasureDef) --> Target <br/>
+getTargets(idUser) --> List<Target> <br/>
+setTarget(Target) --> Bool <br/>
+updateTarget(Target) --> 0 if ok else -1 <br/>
+deleteTarget(Target) --> Bool <br/>
+getCurrentHealth(idUser) --> List<Measure> <br/>
+getReminder(idUser) --> List<Reminder> <br/>
+setReminder(Reminder) --> 0 if ok else -1 <br/>
+updateReminder(Reminder) --> idReminder <br/>
+deleteReminder(Reminder) --> Bool <br/>
+getVitalSigns(idUser) --> List<Measure> <br/>
+setMeasure(Measure) --> Measure <br/>
+updateMeasure(Measure) ---> int idMeasure
+deleteMeasure() ---> 0 if ok else -1  
+getMeasure(idUser) --> List<Measure> <br/>
+getMeasureDefinition(idMeasureDef) --> List<MeaureDefinition> <br/>
+
+
 
 ---
 
