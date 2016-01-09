@@ -16,7 +16,7 @@
 			<xs:element name="targets" type="listTargetType"/>
 			<xs:element name="listreminder" type="listReminderType"/>
 		</xs:sequence>
-		<xs:attribute name="idUser" type="xs:integer"/>
+		<xs:attribute name="idPerson" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="familyType">
 		<xs:sequence>
