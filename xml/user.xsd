@@ -4,6 +4,7 @@
 	<xs:element name="user" type="userType"/>
 	<xs:complexType name="userType">
 		<xs:sequence>
+			<xs:element name="idPerson" type="xs:integer"/>
 			<xs:element name="firstname" type="xs:string"/>
 			<xs:element name="lastname" type="xs:string"/>
 			<xs:element name="birthdate" type="xs:dateTime"/>
@@ -16,24 +17,23 @@
 			<xs:element name="targets" type="listTargetType"/>
 			<xs:element name="listreminder" type="listReminderType"/>
 		</xs:sequence>
-		<xs:attribute name="idPerson" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="familyType">
 		<xs:sequence>
+			<xs:element name="idFamily" type="xs:integer"/>
 			<xs:element name="firstname" type="xs:string"/>
 			<xs:element name="lastname" type="xs:string"/>
 			<xs:element name="role" type="xs:string"/>
 		</xs:sequence>
-		<xs:attribute name="idFamily" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="doctorType">
 		<xs:sequence>
+			<xs:element name="idDoctor" type="xs:integer"/>
 			<xs:element name="firstname" type="xs:string"/>
 			<xs:element name="lastname" type="xs:string"/>
 			<xs:element name="specialization" type="xs:string"/>
 			<xs:element name="city" type="xs:string"/>
 		</xs:sequence>
-		<xs:attribute name="idDoctor" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="listMeasureType">
 		<xs:sequence>
@@ -42,11 +42,11 @@
 	</xs:complexType>
 	<xs:complexType name="measureType">
 		<xs:sequence>
+			<xs:element name="idMeasure" type="xs:integer"/>
 			<xs:element name="measureDefinition" type="measureDefinitionType"/>
 			<xs:element name="value" type="xs:string"/>
 			<xs:element name="timestamp" type="xs:dateTime"/>
 		</xs:sequence>
-		<xs:attribute name="idMeasure" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="listTargetType">
 		<xs:sequence>
@@ -55,6 +55,7 @@
 	</xs:complexType>
 	<xs:complexType name="targetType">
 		<xs:sequence>
+			<xs:element name="idTarget" type="xs:integer"/>
 			<xs:element name="measureDefinition" type="measureDefinitionType"/>
 			<xs:element name="value" type="xs:string"/>
 			<xs:element name="startDateTarget" type="xs:dateTime"/>
@@ -62,7 +63,6 @@
 			<xs:element name="conditionTarget" type="xs:string"/>
 			<xs:element name="achieved" type="xs:boolean"/>
 		</xs:sequence>
-		<xs:attribute name="idTarget" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="listReminderType">
 		<xs:sequence>
@@ -71,23 +71,23 @@
 	</xs:complexType>
 	<xs:complexType name="reminderType">
 		<xs:sequence>
+			<xs:element name="idReminder" type="xs:integer"/>
 			<xs:element name="text" type="xs:string"/>
 			<xs:element name="createReminder" type="xs:dateTime"/>
 			<xs:element name="expireReminder" type="xs:dateTime"/>
 			<xs:element name="autocreate" type="xs:boolean"/>
 			<xs:element name="relevanceLevel" type="xs:integer"/>
 		</xs:sequence>
-		<xs:attribute name="idReminder" type="xs:integer"/>
 	</xs:complexType>
 	<xs:complexType name="measureDefinitionType">
 		<xs:sequence>
+			<xs:element name="idMeasureDefinition" type="xs:integer"/>
 			<xs:element name="measureName" type="xs:string"/>
 			<xs:element name="measureType" type="xs:string"/>
 			<xs:element name="startValue" type="xs:string"/>
 			<xs:element name="endValue" type="xs:string"/>
 			<xs:element name="alarmLevel" type="xs:string"/>
 		</xs:sequence>
-		<xs:attribute name="idMeasureDefinition" type="xs:integer"/>
 	</xs:complexType>
 	<xs:simpleType name="addressType">
 		<xs:restriction base="xs:string">
