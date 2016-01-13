@@ -42,7 +42,6 @@ insertNewReminder(idUser) --> Bool <br/>
 checkTarget(Measure) --> Bool <br/>
 readTargets(idUser) --> List<Target> <br/>
 insertNewTarget(Target, idUser) --> Bool <br/>
-visualizeMeasure(idUser) --> List<Measure> <br/>
 
 ## Doctor
 readDoctor() --> Doctor <br/>
