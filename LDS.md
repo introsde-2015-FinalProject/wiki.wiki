@@ -11,13 +11,13 @@ updateDoctor(Doctor) --> Bool <br/>
 getFamily(idFamily) --> Family <br/>
 getTargetByMeasure(idUser, measureName) --> Target <br/>
 setMeasure(idUser, measure, value) --> Bool <br/>
-getCurrentHealth(idUser) --> List<Measure> <br/>
-getReminder(idUser) --> List<Reminder> <br/>
-getVitalSigns(idUser) --> List<Measure> <br/>
+getCurrentHealth(idUser) --> List&lt;Measure&gt; <br/>
+getReminder(idUser) --> List&lt;Reminder&gt; <br/>
+getVitalSigns(idUser) --> List&lt;Measure&gt; <br/>
 getMeasureDefinition(idMeasureDef) --> MeaureDefinition <br/>
-getTargets(idUser) --> List<Target> <br/>
+getTargets(idUser) --> List&lt;Target&gt; <br/>
 setTarget(Target) --> Bool <br/>
-getMeasure(idUser) --> List<Measure> <br/>
-getUsersByDoctor(idUser) --> List<User> <br/>
-getCurrentHealth(idUser) --> List<Measure> <br/>
+getMeasure(idUser) --> List&lt;Measure&gt; <br/>
+getUsersByDoctor(idUser) --> List&lt;User&gt; <br/>
+getCurrentHealth(idUser) --> List&lt;Measure&gt; <br/>
 setRimender(Reminder) --> Bool <br/>
